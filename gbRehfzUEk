@@ -1,0 +1,9 @@
+```python
+import random
+
+answers = ["Có", "Không", "Có thể", "Hãy thử lại sau", "Rất có khả năng", "Tuỳ thuộc vào hoàn cảnh"]
+
+random_answer = random.choice(answers)
+
+print(random_answer)
+```
